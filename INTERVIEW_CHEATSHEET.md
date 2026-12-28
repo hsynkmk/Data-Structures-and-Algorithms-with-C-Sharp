@@ -65,10 +65,11 @@ Trie          —       O(L)    O(L)    O(L)     L = key length
 | Merge | O(n log n) | O(n) | ✅ | Need stable sort, or external sort (huge files) |
 | Quick | O(n log n) avg, O(n²) worst | O(log n) | ❌ | General-purpose, fastest in practice |
 | Heap | O(n log n) | O(1) | ❌ | Need O(n log n) **worst-case** with O(1) memory |
-| Counting | O(n + k) | O(k) | ✅ | Small integer range (k = range size) |
+| Counting | O(n + k) | O(n + k) | ✅ | Small integer range (k = range size) |
 | Bucket | O(n + k) avg | O(n) | ✅ | Uniformly distributed inputs |
 
-**Default real-world sort:** introsort (Quick + Heap fallback) — what `Array.Sort` uses in .NET.
+**Default real-world sort:** introsort (Quick + Heap fallback) — what `Array.Sort` uses in .NET. It is
+**not stable**; LINQ's `OrderBy` is.
 
 ---
 
@@ -198,7 +199,10 @@ var sd = new SortedDictionary<int, string>();
 
 // ✅ PriorityQueue<TElement, TPriority> (.NET 6+) — min-heap by default
 var pq = new PriorityQueue<int, int>();
-pq.Enqueue(value: 42, priority: 5);
+pq.Enqueue(element: 42, priority: 5);
+
+// ✅ Max-heap: compare the other way round. Never `(a, b) => b - a`: it can overflow
+var maxPq = new PriorityQueue<int, int>(Comparer<int>.Create((a, b) => b.CompareTo(a)));
 
 // ✅ Tuples for multi-return
 (int min, int max) GetBounds(int[] arr) => (arr.Min(), arr.Max());
@@ -225,7 +229,7 @@ Before you start coding:
 
 While coding:
 - [ ] Named variables clearly (`left/right`, not `l/r`)
-- [ ] Walked through one example at the whiteboard
+- [ ] Walked through one example
 - [ ] Mentioned trade-offs out loud — interviewers grade your **thinking**, not just your code
 
 After coding:

@@ -16,7 +16,7 @@ why "O(n log n)" is a wall for comparison sorts.
 | 04 | [Merge Sort](04.Merge-Sort.md) | O(n log n) | O(n log n) | O(n log n) | O(n) | ✅ | Predictable, external sort |
 | 05 | [Quick Sort](05.Quick-Sort.md) | O(n log n) | O(n log n) | O(n²) | O(log n) | ❌ | Fastest in practice |
 | 06 | [Heap Sort](06.Heap-Sort.md) | O(n log n) | O(n log n) | O(n log n) | O(1) | ❌ | In-place, no bad case |
-| 07 | [Counting Sort](07.Counting-Sort.md) | O(n+k) | O(n+k) | O(n+k) | O(k) | ✅ | Integers in known range |
+| 07 | [Counting Sort](07.Counting-Sort.md) | O(n+k) | O(n+k) | O(n+k) | O(n+k) | ✅ | Integers in known range |
 | 08 | [Radix Sort](08.Radix-Sort.md) | O(d·(n+k)) | O(d·(n+k)) | O(d·(n+k)) | O(n+k) | ✅ | Beats O(n log n) for fixed-width keys |
 | 09 | [Bucket Sort](09.Bucket-Sort.md) | O(n+k) | O(n+k) | O(n²) | O(n) | ✅ | Uniformly distributed data |
 
@@ -27,6 +27,15 @@ why "O(n log n)" is a wall for comparison sorts.
 - **General-purpose, fastest average** → Quick Sort (what most libraries use, hybridized).
 - **Guaranteed O(n log n), O(1) space** → Heap Sort.
 - **Integers / keys in a small known range** → Counting or Radix Sort (beat the comparison wall).
+
+### What .NET does
+
+- `Array.Sort`, `List<T>.Sort` and `Span<T>.Sort` use **introsort**: quick sort with a
+  median-of-three pivot, insertion sort for pieces of 16 elements or fewer, and heap sort when the
+  recursion gets too deep. So the worst case is O(n log n). They sort in place and are **not stable**.
+- LINQ's `OrderBy(...).ThenBy(...)` is **stable** and returns a new sequence.
+
+Need a stable in-place result? Add the original index as a second key, or use `OrderBy`.
 
 > The O(n log n) lower bound applies to **comparison** sorts. Counting/Radix/Bucket sidestep it
 > by *not comparing* elements — see [Big-O](../00-Foundations/02.Big-O-and-Complexity.md).

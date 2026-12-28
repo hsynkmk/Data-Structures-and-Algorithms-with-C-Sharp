@@ -15,11 +15,12 @@ insertion speed, and memory — that trade-off is the heart of choosing a data s
 | 04 | [Stacks](04.Stacks.md) | LIFO — last in, first out |
 | 05 | [Queues & Deques](05.Queues-and-Deques.md) | FIFO and double-ended variants |
 | 06 | [Hash Tables](06.Hash-Tables.md) | O(1) average lookup by key — the secret weapon |
+| 07 | [Choosing a .NET Collection](07.Choosing-a-DotNet-Collection.md) | Which built-in type to use, and what each one costs |
 
 ## After this module you can
 
 - Pick the right linear structure for a problem and justify it with complexity.
-- Implement each from scratch and use the C# built-ins (`List<T>`, `Stack<T>`, `Queue<T>`, `Dictionary<T,K>`).
+- Implement each from scratch and use the C# built-ins (`List<T>`, `Stack<T>`, `Queue<T>`, `Dictionary<TKey, TValue>`).
 - Solve classic problems with two pointers, hashing, and stack/queue patterns.
 
 ---

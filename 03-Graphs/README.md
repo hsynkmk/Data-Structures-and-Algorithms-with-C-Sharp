@@ -14,6 +14,7 @@ Once you can represent a graph and traverse it, a huge family of problems opens 
 | 03 | [Topological Sort](03.Topological-Sort.md) | Ordering tasks with dependencies (Kahn + DFS) |
 | 04 | [Shortest Paths](04.Shortest-Paths.md) | Dijkstra, Bellman-Ford, Floyd-Warshall |
 | 05 | [Minimum Spanning Trees](05.Minimum-Spanning-Trees.md) | Kruskal & Prim — cheapest connecting network |
+| 06 | [More Graph Algorithms](06.More-Graph-Algorithms.md) | Two-coloring, strongly connected components, 0-1 BFS, A* |
 
 ## After this module you can
 

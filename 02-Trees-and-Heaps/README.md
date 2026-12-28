@@ -17,6 +17,7 @@ that make certain problems suddenly easy.
 | 05 | [Tries](05.Tries.md) | Prefix trees for strings & autocomplete |
 | 06 | [Union-Find (DSU)](06.Union-Find-DSU.md) | Near-O(1) "are these connected?" |
 | 07 | [Segment & Fenwick Trees](07.Segment-and-Fenwick-Trees.md) | O(log n) range queries & updates |
+| 08 | [B-Trees](08.B-Trees.md) | Wide, shallow trees: how database indexes work |
 
 ## After this module you can
 

@@ -19,8 +19,9 @@ Copy the skeleton below when adding a new topic. Keep the section order and the 
    hand-traced example on a small input.
 4. **`## 🧾 Pseudocode`** — language-agnostic. This is the part you should be able to
    reproduce from memory.
-5. **`## 💻 C# Implementation`** — complete, idiomatic, runnable-looking C#. Prefer clarity
-   over cleverness; add brief comments only where the *why* isn't obvious.
+5. **`## 💻 C# Implementation`** — complete, idiomatic C# that compiles. Prefer clarity
+   over cleverness; add brief comments only where the *why* isn't obvious. `tests/extract.py` collects
+   these blocks, so add a test for new code to `tests/Program.cs`.
 6. **`## ⏱️ Complexity`** — a time/space table **plus one or two sentences of reasoning**.
    Numbers without the "why" don't teach.
 7. **`## ⚖️ When to Use It`** — trade-offs versus the alternatives. When is this the *wrong*

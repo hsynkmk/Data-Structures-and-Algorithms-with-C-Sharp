@@ -11,6 +11,7 @@ problem and *knowing* which tool it wants.
 |---|-------|-----------|
 | 01 | [Problem-Solving Patterns](01.Problem-Solving-Patterns.md) | A catalog mapping problem *signals* → the right technique |
 | 02 | [Study Plan](02.Study-Plan.md) | An ordered roadmap + spaced-repetition checklist |
+| 03 | [Testing Your Solution](03.Testing-Your-Solution.md) | Find your own bugs with a brute-force comparison |
 
 Also at the repo root: the one-page [Interview Cheat Sheet](../INTERVIEW_CHEATSHEET.md).
 

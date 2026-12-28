@@ -1,0 +1,4 @@
+tests/Snippets.g.cs
+bin/
+obj/
+__pycache__/

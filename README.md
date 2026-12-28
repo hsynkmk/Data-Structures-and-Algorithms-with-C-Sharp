@@ -17,14 +17,14 @@ This isn't a loose reference — it's an **ordered curriculum**. The folders are
 | # | Module | What you'll learn | Why it's here |
 |---|--------|-------------------|---------------|
 | **00** | [Foundations](00-Foundations/README.md) | Big-O, recursion, bit manipulation | The lens you'll view everything else through |
-| **01** | [Linear Structures](01-Linear-Structures/README.md) | Arrays, strings, linked lists, stacks, queues, hash tables | The building blocks of every program |
-| **02** | [Trees & Heaps](02-Trees-and-Heaps/README.md) | BST, traversals, AVL, heaps, tries, union-find, segment trees | Hierarchies, priorities, and fast range/set ops |
-| **03** | [Graphs](03-Graphs/README.md) | Representations, BFS/DFS, topo sort, shortest paths, MST | Modeling relationships and networks |
+| **01** | [Linear Structures](01-Linear-Structures/README.md) | Arrays, strings, linked lists, stacks, queues, hash tables, choosing a .NET collection | The building blocks of every program |
+| **02** | [Trees & Heaps](02-Trees-and-Heaps/README.md) | BST, traversals, AVL, heaps, tries, union-find, segment trees, B-trees | Hierarchies, priorities, and fast range/set ops |
+| **03** | [Graphs](03-Graphs/README.md) | Representations, BFS/DFS, topo sort, shortest paths, MST, SCC, A* | Modeling relationships and networks |
 | **04** | [Sorting](04-Sorting/README.md) | 9 sorting algorithms + when to use which | The classic lens on trade-offs |
 | **05** | [Searching](05-Searching/README.md) | Linear, binary (+ on the answer), jump, exponential, ternary | Finding things fast |
 | **06** | [Algorithm Paradigms](06-Algorithm-Paradigms/README.md) | Two pointers, sliding window, prefix sums, divide & conquer, backtracking, greedy, DP | **How to actually solve problems** |
 | **07** | [String Algorithms](07-String-Algorithms/README.md) | KMP, Rabin-Karp, Z-algorithm | Pattern matching at scale |
-| **08** | [Interview & Patterns](08-Interview-and-Patterns/README.md) | Pattern catalog, study plan, cheat sheet | Tying it all together |
+| **08** | [Interview & Patterns](08-Interview-and-Patterns/README.md) | Pattern catalog, study plan, testing your solution, cheat sheet | Tying it all together |
 
 ---
 
@@ -63,6 +63,28 @@ A concrete week-by-week roadmap lives in the [Study Plan](08-Interview-and-Patte
 Every file follows the same shape — intuition → how it works → pseudocode → C# → complexity →
 trade-offs → mistakes → applications → **practice with full solutions** → takeaways. See
 [TEMPLATE.md](TEMPLATE.md) for the full spec (and use it if you contribute).
+
+---
+
+## 🧪 The Code Is Tested
+
+The C# blocks in the chapters are compiled for every push, and the algorithms and solutions are compared
+with brute-force versions on random inputs. To run it yourself (Python 3 and the .NET 10 SDK or later):
+
+```bash
+python tests/extract.py                # collects the code blocks from the chapters
+dotnet run --project tests             # compiles and tests them
+python scripts/check_links.py          # checks the links
+```
+
+Blocks under *Common Mistakes* are left out, because many of them are wrong on purpose.
+
+---
+
+## 📚 Related
+
+- [The-Csharp-NET-Book](https://github.com/hsynkmk/The-Csharp-NET-Book) — the language and the runtime
+- [SQL-Book](https://github.com/hsynkmk/SQL-Book) — where B-trees do their work
 
 ---
 
